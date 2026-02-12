@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Transformation Digital</title>
+    
+    <!-- Material Design Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    
+    <!-- Material Components Web CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/material-components-web@latest/dist/material-components-web.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="material-icons">transform</span>
+                <span>Portfolio</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span class="material-icons">menu</span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À Propos</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle"><span class="material-icons">dark_mode</span></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Héro -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Transformateur Digital</h1>
+                <p class="hero-subtitle">Étudiant en Transformation Digitale | Innovateur | Visionnaire</p>
+                <p class="hero-description">Créer des solutions numériques qui transforment les entreprises et améliorent l'expérience utilisateur</p>
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar-circle">
+                    <img src="img/photo.jpg" alt="Photo de la personne" class="avatar-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2 class="section-title">À Propos de Moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Je suis un étudiant passionné par la transformation digitale, cherchant à comprendre comment la technologie peut révolutionner les processus métier et créer de la valeur.</p>
+                    <p>Mon parcours me permet d'explorer les domaines de:</p>
+                    <ul class="about-list">
+                        <li><span class="material-icons">check_circle</span> L'innovation technologique</li>
+                        <li><span class="material-icons">check_circle</span> La transformation des processus</li>
+                        <li><span class="material-icons">check_circle</span> L'expérience utilisateur</li>
+                        <li><span class="material-icons">check_circle</span> La stratégie digitale</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>Projets Réalisés</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Dédication</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5+</h3>
+                        <p>Domaines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2 class="section-title">Compétences</h2>
+            <div class="skills-grid">
+                <!-- Catégorie 1: Stratégie -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <span class="material-icons">target</span>
+                        <h3>Stratégie Digitale</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-tag">Transformation Digitale</span>
+                        <span class="skill-tag">Analyse de Marché</span>
+                        <span class="skill-tag">Planification Stratégique</span>
+                        <span class="skill-tag">Change Management</span>
+                    </div>
+                </div>
+
+                <!-- Catégorie 2: Développement -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <span class="material-icons">code</span>
+                        <h3>Développement Web</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Web Design</span>
+                    </div>
+                </div>
+
+                <!-- Catégorie 3: Outils -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <span class="material-icons">build</span>
+                        <h3>Outils & Outils</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Google Analytics</span>
+                        <span class="skill-tag">Project Management</span>
+                    </div>
+                </div>
+
+                <!-- Catégorie 4: Soft Skills -->
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <span class="material-icons">people</span>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Résolution de Problèmes</span>
+                        <span class="skill-tag">Adaptabilité</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="material-icons">analytics</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Plateforme d'Analyse Digitale</h3>
+                        <p>Développement d'une solution d'analyse pour suivre les métriques de transformation digitale des entreprises.</p>
+                        <div class="project-tags">
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">Data</span>
+                        </div>
+                        <a href="#" class="project-link">Voir plus <span class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="material-icons">shopping_cart</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Moderne</h3>
+                        <p>Création d'une plateforme de vente en ligne avec expérience utilisateur optimisée et paiement sécurisé.</p>
+                        <div class="project-tags">
+                            <span class="tag">E-Commerce</span>
+                            <span class="tag">Frontend</span>
+                            <span class="tag">UX/UI</span>
+                        </div>
+                        <a href="#" class="project-link">Voir plus <span class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="material-icons">school</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Plateforme d'Apprentissage</h3>
+                        <p>Application éducative interactive pour la formation en transformation digitale et nouvelles technologies.</p>
+                        <div class="project-tags">
+                            <span class="tag">Education</span>
+                            <span class="tag">Learning</span>
+                            <span class="tag">Web App</span>
+                        </div>
+                        <a href="#" class="project-link">Voir plus <span class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="material-icons">security</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Système de Gestion Sécurisé</h3>
+                        <p>Développement d'une solution de gestion d'entreprise avec focus sur la cybersécurité et la conformité.</p>
+                        <div class="project-tags">
+                            <span class="tag">Security</span>
+                            <span class="tag">Backend</span>
+                            <span class="tag">Enterprise</span>
+                        </div>
+                        <a href="#" class="project-link">Voir plus <span class="material-icons">arrow_forward</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entrez en Contact</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="material-icons">email</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>votre.email@example.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="material-icons">location_on</span>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Votre Ville, Pays</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="material-icons">phone</span>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+216 XX XXX XXX</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre Nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Sujet" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Envoyer le Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>À Propos</h4>
+                    <p>Portfolio de transformateur digital - Étudiant passionné par l'innovation</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#projets">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux Sociaux</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><span class="material-icons">link</span></a>
+                        <a href="#" class="social-link"><span class="material-icons">link</span></a>
+                        <a href="#" class="social-link"><span class="material-icons">link</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Portfolio Transformation Digital. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Material Components Web JS -->
+    <script src="https://unpkg.com/material-components-web@latest/dist/material-components-web.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
